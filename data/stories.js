@@ -1,7 +1,7 @@
 // Story paths. Each step highlights people on the tree and cites sources.
 window.STORIES = [
   {
-    id: "questionable", title: "The Questionable Kid",
+    group: "Big ideas", id: "questionable", title: "The Questionable Kid",
     blurb: "A rumour about one man’s father, and what it did to a dynasty.",
     steps: [
       { title: "A birth under a cloud",
@@ -23,7 +23,7 @@ window.STORIES = [
     ]
   },
   {
-    id: "kingmakers", title: "The Kingmakers",
+    group: "Big ideas", id: "kingmakers", title: "The Kingmakers",
     blurb: "The Jochids rarely took the throne, but they decided who did.",
     steps: [
       { title: "An inheritance in the west",
@@ -49,7 +49,7 @@ window.STORIES = [
     ]
   },
   {
-    id: "lineran", title: "When the Line Ran Out",
+    group: "Big ideas", id: "lineran", title: "When the Line Ran Out",
     blurb: "1359: the Batu house dies out, but the Chinggisid rule does not.",
     steps: [
       { title: "The high point",
@@ -87,7 +87,7 @@ window.STORIES = [
     ]
   },
   {
-    id: "kazakhs", title: "The Kazakh Line",
+    group: "Big ideas", id: "kazakhs", title: "The Kazakh Line",
     blurb: "From Urus Khan to the last Kazakh khan.",
     steps: [
       { title: "A new khanate",
@@ -109,7 +109,7 @@ window.STORIES = [
     ]
   },
   {
-    id: "borrowed", title: "Borrowed Blood",
+    group: "Big ideas", id: "borrowed", title: "Borrowed Blood",
     blurb: "Timur and Mamai could not be Chinggisids, so they worked around it.",
     steps: [
       { title: "A conqueror outside the family",
@@ -135,7 +135,7 @@ window.STORIES = [
     ]
   },
   {
-    id: "writers", title: "Who Wrote the Tree?",
+    group: "Big ideas", id: "writers", title: "Who Wrote the Tree?",
     blurb: "Every genealogy we use was written by someone with a reason.",
     steps: [
       { title: "Trees are made later",
@@ -154,6 +154,147 @@ window.STORIES = [
         focus: ["chinggis", "jochi", "batu", "toqtamish", "kerei", "timur", "babur"],
         text: "One man’s descendants went on to rule from Crimea to Kazakhstan to India, and each of them needed a family tree to prove it. The tree is a political tool as much as a record of who fathered whom.",
         src: ["biran_landa"] }
+    ]
+  },
+  // ---------------- Notable Jochi descendants ----------------
+  {
+    group: "Notable descendants", id: "batu", title: "Batu: The Khan Who Chose the Khan",
+    blurb: "He took Russia, and then he decided who got the throne.",
+    steps: [
+      { title: "He goes west",
+        focus: ["jochi", "batu"],
+        text: "After Jochi died, Batu led the army west. He took the Rus principalities and went as far as Hungary. Then he stopped and settled on the Volga, and that is where Sarai and the Golden Horde start.",
+        src: ["wk5", "wk9"] },
+      { title: "He stays out of the fight",
+        focus: ["batu", "guyuk", "ogodei", "chagatai"],
+        text: "Batu did not go to Güyük’s qiriltai in 1246. The lecture splits the family into two sides, the Jochids and Toluids on one side and the Chagatayids and Ögödeids on the other. Batu picked a side.",
+        src: ["wk6"] },
+      { title: "He picks Möngke",
+        focus: ["batu", "mongke", "tolui"],
+        text: "Batu backed Möngke, and Möngke became Great Khan in 1251. So the son whose father people doubted ended up deciding who got the throne.",
+        src: ["wk6"] },
+      { title: "So what",
+        focus: ["jochi", "batu", "mongke", "orda"],
+        text: "Batu did not need the title. He had Sarai, the army, and the power to pick the Great Khan. Otkirbay says the stories about Jochi’s father got louder because Batu was so powerful, which makes sense if people were worried about him.",
+        src: ["otkirbay"] }
+    ]
+  },
+  {
+    group: "Notable descendants", id: "berke", title: "Berke: The Muslim Khan",
+    blurb: "The first Mongol prince to become Muslim.",
+    steps: [
+      { title: "A different kind of khan",
+        focus: ["jochi", "batu", "berke"],
+        text: "Berke was Batu’s younger brother and became khan in 1257. He was the first Mongol prince to become Muslim. The class slides give 1252 for his conversion, but another slide says 1267, which is the end of his reign, so here it is just the 1250s.",
+        src: ["wk7"] },
+      { title: "The fight with Hülegü",
+        focus: ["berke", "hulegu", "tolui"],
+        text: "Hülegü ruled Iran for the Mongols, and Berke did not like him. The two did not get along, and the Horde and the Ilkhanate kept fighting over the Caucasus after that.",
+        src: ["wk7"] },
+      { title: "Egypt",
+        focus: ["berke", "hulegu"],
+        text: "Berke made an alliance with the Mamluks of Egypt against Hülegü. Two Mongol states were on opposite sides, and a Mongol khan was on the same side as Muslim Egypt.",
+        src: ["wk7"] },
+      { title: "So what",
+        focus: ["berke", "ozbeg", "hulegu", "mongke"],
+        text: "Berke shows that the Chinggisid family was not one team. Islam was part of why they split, and the Horde kept Islam in its future after him.",
+        src: ["wk7", "wk9"] }
+    ]
+  },
+  {
+    group: "Notable descendants", id: "ozbeg", title: "Özbeg: The Horde at Its Best",
+    blurb: "The strongest years of Batu’s line, and then the fall.",
+    steps: [
+      { title: "The Horde is strong",
+        focus: ["toqta", "bo", "ozbeg"],
+        text: "Özbeg was khan from 1313 to 1341 and ruled from Sarai. This is when the Horde was at its strongest. Toqta had already beaten Nogai before him, so the khan was in charge again.",
+        src: ["wk9"] },
+      { title: "Islam and trade",
+        focus: ["ozbeg", "mengu"],
+        text: "Week 9 connects Özbeg with Islam and with the trade port of Caffa. The Horde ruled the Russian steppe, and the trade made it richer.",
+        src: ["wk9"] },
+      { title: "His son and grandson",
+        focus: ["ozbeg", "janibeg", "berdibeg"],
+        text: "His son Janibeg took over in 1342 and kept the Horde strong. He even took Tabriz in 1357. Then Janibeg’s son Berdibeg was murdered in 1359, and the Batu line ended.",
+        src: ["landa", "camb_gh"] },
+      { title: "So what",
+        focus: ["batu", "mengu", "ozbeg", "janibeg", "berdibeg"],
+        text: "Özbeg and Janibeg are the last strong khans of Batu’s line. They show what the Horde looked like with a strong khan, which is why 1359 matters so much.",
+        src: ["landa"] }
+    ]
+  },
+  {
+    group: "Notable descendants", id: "toqtamish", title: "Toqtamish: Timur’s Friend and Enemy",
+    blurb: "He put the Horde back together and then lost it.",
+    steps: [
+      { title: "No strong khan",
+        focus: ["berdibeg", "mamai"],
+        text: "After 1359 the Horde had no strong khan. Khans came and went, and Mamai, a general who could not be khan himself, ran the western half through puppet khans.",
+        src: ["landa", "biran_landa"] },
+      { title: "Timur helps",
+        focus: ["tuqa", "toqtamish", "timur"],
+        text: "Toqtamish was a Chinggisid from Tuqa-Timur’s line, and he got help from Timur. Around 1378 he put the two halves of the Horde back together.",
+        src: ["landa"] },
+      { title: "He wins",
+        focus: ["toqtamish", "mamai"],
+        text: "He beat Mamai in 1381 and burned Moscow in 1382. For a moment it looked like the Horde was back.",
+        src: [] },
+      { title: "He loses",
+        focus: ["toqtamish", "timur"],
+        text: "Toqtamish then fought Timur, the same man who helped him. Timur beat him in the 1390s and went deep into the steppe. Toqtamish never got his power back, and he died in 1406.",
+        src: ["wk11", "landa"] },
+      { title: "So what",
+        focus: ["toqtamish", "tuqa", "hajji", "ulugh", "akhmat"],
+        text: "Toqtamish got his right to rule from Chinggisid blood and his power from Timur. When he stopped listening to Timur, he lost. After him the Horde split into Crimea, Kazan, the Great Horde and the rest.",
+        src: ["wk11"] }
+    ]
+  },
+  {
+    group: "Notable descendants", id: "hajji", title: "Hajji Giray: The Dynasty That Lasted",
+    blurb: "The Crimean khans, and why a small khanate outlasted a big empire.",
+    steps: [
+      { title: "Crimea starts",
+        focus: ["tuqa", "toqtamish", "hajji"],
+        text: "The lecture says Hajji Giray started the Crimean Khanate in 1430. In the usual account he comes from Tuqa-Timur’s line, like Toqtamish.",
+        src: ["wk11"] },
+      { title: "More than 350 years",
+        focus: ["hajji"],
+        text: "The Giray dynasty ruled Crimea until Russia took it in 1783. That is more than 350 years, which is a very long time for a Mongol state.",
+        src: ["wk11", "last"] },
+      { title: "On Moscow’s side",
+        focus: ["hajji", "akhmat"],
+        text: "In 1480 Akhmat’s Great Horde stood against Ivan III at the Ugra River. The Crimean khan at the time, Mengli Giray, was an ally of Moscow, so the old Horde was fighting another Jochid state’s friend.",
+        src: [] },
+      { title: "So what",
+        focus: ["tuqa", "hajji", "ulugh", "akhmat"],
+        text: "Crimea shows the Chinggisid idea did not need one big empire. A small khanate with the right family name could last for centuries, and the Girays proved it.",
+        src: ["last"] }
+    ]
+  },
+  {
+    group: "Notable descendants", id: "uzbek", title: "Abu’l-Khayr and Shibani Khan: The Uzbek Line",
+    blurb: "One of Jochi’s sons, and where his family ended up.",
+    steps: [
+      { title: "Shiban’s family",
+        focus: ["jochi", "shiban"],
+        text: "Shiban was one of Jochi’s sons, and the Week 11 slide calls him the fifth. His descendants are the Shibanids, and they are where the Uzbeks come from.",
+        src: ["wk11"] },
+      { title: "Abu’l-Khayr",
+        focus: ["shiban", "abulkhayr", "kerei", "janibek"],
+        text: "Abu’l-Khayr was khan from 1428 to 1468 and built a big state in the Uzbek steppe. Kerei and Janibek left him around 1465 and started the Kazakh Khanate, so the Uzbeks and Kazakhs split from the same place.",
+        src: ["wk11", "kazakh_khanate"] },
+      { title: "Shibani Khan",
+        focus: ["abulkhayr", "shibani", "timur", "babur"],
+        text: "His grandson Shibani Khan took Samarkand and Bukhara from the Timurids around 1500. Babur lost Samarkand to him, and that is part of why Babur ended up going to India.",
+        src: ["wk11"] },
+      { title: "Siberia",
+        focus: ["shiban", "kuchum"],
+        text: "Another Shibanid, Kuchum, ruled Siberia until the Cossacks beat him in the 1580s.",
+        src: [] },
+      { title: "So what",
+        focus: ["shiban", "abulkhayr", "shibani", "kuchum", "babur"],
+        text: "One son of Jochi gave us Uzbek rulers, Siberian khans, and the man who pushed Babur out of Samarkand. If you follow Jochi’s tree, it ends up in a lot of places.",
+        src: ["wk11"] }
     ]
   }
 ];

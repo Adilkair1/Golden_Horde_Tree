@@ -50,7 +50,10 @@ button.link { background: none; border: none; padding: 0; color: var(--gold); te
 .years { color: var(--muted); font-style: italic; margin-top: 0 !important; }
 .so { border-left: 3px solid var(--gold); padding-left: 0.6rem; }
 .flag { border-left: 3px solid var(--red); padding-left: 0.6rem; color: #f1b3a2; font-size: 0.92rem; }
-.flag:empty, .so:empty { display: none; }
+.legacy { border-left: 3px solid #9bc77a; padding-left: 0.6rem; }
+.flag:empty, .so:empty, .legacy:empty { display: none; }
+.group-head { margin: 0.9rem 0 0.4rem; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
+.group-head:first-child { margin-top: 0; }
 .step-count { color: var(--muted); font-size: 0.85rem; }
 .step-nav { display: flex; justify-content: space-between; margin-top: 0.8rem; }
 

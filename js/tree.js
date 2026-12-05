@@ -166,6 +166,7 @@
     $("person-years").textContent = p.years + " · " + BRANCHES[p.branch].label;
     $("person-role").textContent = p.role || "";
     $("person-note").textContent = p.note || "";
+    $("person-legacy").textContent = (window.LEGACY && window.LEGACY[id]) ? "Why he is remembered: " + window.LEGACY[id] : "";
     $("person-so").textContent = p.so ? "So what: " + p.so : "";
     $("person-flag").textContent = p.flag ? "Check: " + p.flag : "";
     chips($("person-src"), p.src);
@@ -175,7 +176,12 @@
   }
 
   var list = $("story-list");
+  var lastGroup = null;
   STORIES.forEach(function (st, i) {
+    if (st.group && st.group !== lastGroup) {
+      var gh = document.createElement("li"); gh.className = "group-head"; gh.textContent = st.group;
+      list.appendChild(gh); lastGroup = st.group;
+    }
     var li = document.createElement("li");
     var b = document.createElement("button"); b.type = "button";
     b.innerHTML = '<span class="t"></span><span class="b"></span>';

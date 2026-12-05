@@ -272,3 +272,22 @@ window.EXTRA_LINKS = [
   { from: "timur",     to: "toqtamish", type: "conflict", label: "patron, then enemy", src: ["landa", "wk11"] },
   { from: "chagatai",  to: "babur",     type: "mother",   label: "Babur’s mother’s side", src: ["wk11"] }
 ];
+
+// Short "why he is remembered" lines for the stronger Jochid rulers.
+window.LEGACY = {
+  batu: "Batu is the reason the Golden Horde exists. He took Russia and went as far as Hungary, then he stayed on the Volga instead of going back to Mongolia. He could have gone for the title of Great Khan, but he picked who got it instead, and nobody could ignore him.",
+  berke: "Berke is the first Mongol prince to become Muslim. That put the Horde on the side of Egypt against his cousin Hülegü in Iran, and it made Islam a much bigger part of the Horde’s future.",
+  mengu: "Möngke-Temür is the one who kept the Horde going as its own state after Berke. By his time the Horde was acting on its own and not taking orders from a Great Khan.",
+  toqta: "Toqta took the khan’s power back from Nogai, who had been choosing khans for years. After him the Horde was strong again.",
+  ozbeg: "Özbeg ruled when the Horde was at its strongest. Week 9 connects him with Islam and with the trade through Caffa, which is why he is remembered as one of the best Horde khans.",
+  janibeg: "Janibeg kept the Horde strong and even held Tabriz for a short time in 1357. After he died, the Batu line fell apart very fast.",
+  toqtamish: "Toqtamish is the one who put the Horde back together after the mess that started in 1359. He beat Mamai and burned Moscow in 1382, and then he lost everything by fighting Timur, the man who helped him.",
+  hajji: "Hajji Giray started a dynasty that lasted more than 350 years. The Girays ruled Crimea until Russia took it in 1783, which makes them one of the longest lasting Chinggisid families.",
+  ulugh: "Ulugh Muhammad lost the fight for the big throne but built a new state in Kazan. A loser in the old Horde ended up as the founder of a new khanate.",
+  abulkhayr: "Abu’l-Khayr built a big Uzbek state in the steppe. The Kazakhs split away from him, but his grandson Shibani Khan used his name to take Samarkand.",
+  shibani: "Shibani Khan took Samarkand and Bukhara from the Timurids and started the Uzbek state in Central Asia. He also beat Babur, which is part of why Babur ended up going to India.",
+  kasym: "Kasym is remembered as the khan who got the Kazakhs together and made the khanate bigger. Kazakhs still talk about his time as a good one.",
+  tauke: "Tauke is known for the Jeti Zhargy, the Seven Charters. It is the law that helped hold the three zhuzes together when the Dzungars were pushing on them.",
+  abylai: "Abylai had to deal with the Dzungars, the Qing and Russia at the same time. He tried to keep the Kazakhs independent by playing them against each other.",
+  kenesary: "Kenesary fought Russia for around ten years and is the last khan most Kazakhs remember. He shows that the Chinggisid name still meant something about 600 years later."
+};
