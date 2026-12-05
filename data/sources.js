@@ -3,17 +3,6 @@
 window.SOURCES = [
   // ---------- Scholarship ----------
   {
-    id: "biran_joci", kind: "scholarship", short: "Biran, Iranica “Joči”",
-    cite: "Biran, Michal. “Joči.” Encyclopaedia Iranica, vol. XV (2011).",
-    url: "https://www.iranicaonline.org/?p=4233"
-  },
-  {
-    id: "jackson_gh", kind: "scholarship", short: "Iranica “Golden Horde”",
-    cite: "“Golden Horde.” Encyclopaedia Iranica (entry by Peter Jackson).",
-    url: "https://www.iranicaonline.org/?p=2785",
-    verify: "Confirm the author line on the entry page before submitting."
-  },
-  {
     id: "otkirbay", kind: "scholarship", short: "Otkirbay 2021",
     cite: "Agatay (Otkirbay), O. “An Analysis of Joči’s Debated Paternity and His Role in the Altan Uruġ Royal Lineage of Činggis Khan.” Zolotoordynskoe obozrenie / Golden Horde Review 9, no. 4 (2021): 684–714.",
     url: "https://doi.org/10.22378/2313-6197.2021-9-4.684-714"
@@ -45,12 +34,6 @@ window.SOURCES = [
     cite: "“Kazakh Khanate.” Oxford Research Encyclopedia of Asian History.",
     url: "",
     verify: "Add the author, year and URL/DOI from the entry you read."
-  },
-  // ---------- Primary ----------
-  {
-    id: "shm", kind: "primary", short: "Secret History §§254–255",
-    cite: "The Secret History of the Mongols, §§254–255 (the quarrel between Chagatai and Jochi; Chinggis’s response). Use the translation assigned in class.",
-    url: ""
   },
   // ---------- Course lectures ----------
   { id: "wk5",  kind: "lecture", short: "Lecture Wk 5",  cite: "ASIA 203 lecture slides, Week 5 (slides 31–32: Orda/Batu appanages; Jochi’s paternity; kingmakers).", url: "" },

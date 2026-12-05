@@ -15,8 +15,12 @@
 
   var years = PEOPLE.map(function (p) { return p.year; });
   var yMin = Math.min.apply(null, years) - 15, yMax = Math.max.apply(null, years) + 20;
-  var PX_PER_YEAR = 3.7;
-  function yOf(year) { return (year - yMin) * PX_PER_YEAR; }
+  var PX_PER_YEAR = 3.4, LATE_FROM = 1550, LATE_PX = 1.0; // time is compressed after 1550
+  function yOf(year) {
+    var early = Math.min(year, LATE_FROM) - yMin;
+    var late = Math.max(0, year - LATE_FROM);
+    return early * PX_PER_YEAR + late * LATE_PX;
+  }
 
   var pos = {};
   root.descendants().forEach(function (n) {
@@ -210,7 +214,7 @@
 
   // ---------- sources section ----------
   var sl = $("source-list");
-  [["scholarship", "Scholarship and reference works"], ["primary", "Primary source"], ["lecture", "Course lecture slides"]].forEach(function (grp) {
+  [["scholarship", "Scholarship and reference works"], ["lecture", "Course lecture slides"]].forEach(function (grp) {
     var h = document.createElement("h3"); h.textContent = grp[1]; sl.appendChild(h);
     SOURCES.filter(function (s) { return s.kind === grp[0]; }).forEach(function (s) {
       var d = document.createElement("div"); d.className = "src-item " + s.kind; d.id = "src-" + s.id;
