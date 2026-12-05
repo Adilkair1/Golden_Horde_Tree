@@ -1,4 +1,4 @@
-# Jochi's Tree: The Golden Horde Family Tree
+# Jochi's Tree
 
 Creative final project for **ASIA 203, Empire on Horseback** (Rice University).
 
@@ -6,33 +6,25 @@ Creative final project for **ASIA 203, Empire on Horseback** (Rice University).
 - **Video walkthrough:** _add link here_
 - **Repository:** https://github.com/Adilkair1/Golden_Horde_Tree
 
-## The argument
+## The idea
 
-Chinggis Khan's eldest son Jochi was dogged by a rumour that he was not Chinggis's son. His line still became one of the most durable Chinggisid branches, ruling the Golden Horde and later the Crimean, Kazan, Astrakhan, Siberian, Uzbek and Kazakh states. When the Batu house died out in 1359 the family tree broke, but the Chinggisid principle (only Chinggis's descendants may be khan) survived. Later rulers rebuilt legitimacy through other branches (Toqtamish, Abu'l-Khayr, Kerei and Janibek), through marriage (Timur's *güregen* title), or through genealogy-writing (the *Mu'izz al-ansab*, 1426). So the tree is as much a political document as a record of descent.
+Chinggis Khan's oldest son Jochi had people doubting who his father was. His family still ruled the western steppe for centuries, and the Crimean, Kazan, Uzbek and Kazakh khans all came from it. When Batu's line died out in 1359, other sons of Jochi took over, and Timur and Babur found other ways to get Chinggis's blood. The point is that the rule "only Chinggis's family can be khan" lasted longer than the family trees that were supposed to carry it.
 
 ## How to use the site
 
-Pick one of the six story paths (The Questionable Kid, The Kingmakers, When the Line Ran Out, The Kazakh Line, Borrowed Blood, Who Wrote the Tree?) or click any person. Solid lines = direct descent; dashed = generations omitted; dotted red = descent debated by scholars. Vertical position is the approximate date of prominence (compressed after 1550), not a birth year.
+Click anyone on the tree, or pick a name from the list, to read about him and see a rough map of the land he ruled. Click a branch in the legend to light it up. Higher up on the tree is earlier. Solid line = direct descent, dashed = some generations left out, dotted red = historians argue about it.
 
 ## Files
 
 ```
-index.html        page structure
+index.html        page
 css/style.css     styling
 js/d3.min.js      d3 v7 (bundled so the site works offline)
-js/tree.js        layout, zoom, story paths, panels
-data/people.js    people, dates, notes, source tags
-data/stories.js   the six story paths
-data/sources.js   full citations
+js/tree.js        tree, zoom, profiles, maps
+data/people.js    everyone on the tree and what is written about them
+data/regions.js   rough outlines of the land each ruler held
+data/world.js     simplified land outline (Natural Earth, public domain)
+data/sources.js   source list shown at the bottom of the page
 ```
 
-To edit content, change the data files only. Open `index.html` directly in a browser to preview.
-
-## Sources
-
-The full list with links is on the site (Sources section) and in `data/sources.js`. Main works: Otkirbay (Agatay) 2021; Landa 2024 and Biran & Landa 2024 (JRAS); and the course lecture slides.
-
-## Process note
-
-<!-- Edit or remove this line to match the course's policy on AI assistance. -->
-Research, source selection and fact-checking by the author; code scaffolding was written with help from Claude.
+To change what a person says, edit `data/people.js`. Open `index.html` in a browser to preview.

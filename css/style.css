@@ -103,3 +103,22 @@ button.link { background: none; border: none; padding: 0; color: var(--gold); te
   .stage { height: 70vh; border-right: none; border-bottom: 1px solid var(--line); }
   .panel { max-height: none; }
 }
+
+/* ---- people list, profile, map ---- */
+#search { width: 100%; font: inherit; color: var(--ink); background: #151b23; border: 1px solid var(--line); border-radius: 6px; padding: 0.4rem 0.6rem; margin: 0.2rem 0 0.6rem; }
+.pl-group { margin: 0.7rem 0 0.25rem; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.07em; color: var(--muted); display: flex; align-items: center; gap: 6px; }
+.pl-group i { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }
+#people-list button { display: flex; justify-content: space-between; gap: 8px; width: 100%; text-align: left; border: none; background: none; padding: 0.22rem 0.4rem; border-radius: 5px; }
+#people-list button:hover { background: #2a3544; }
+#people-list .yr { color: var(--muted); font-size: 0.82rem; white-space: nowrap; }
+.map { border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: #0e141b; }
+.map svg { display: block; width: 100%; height: auto; }
+.map .nomap { padding: 1.2rem; color: var(--muted); font-size: 0.9rem; text-align: center; }
+.maplabel { color: var(--muted); font-size: 0.82rem; margin: 0.3rem 0 0.6rem !important; font-style: italic; }
+.rel { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-top: 0.6rem; font-size: 0.88rem; color: var(--muted); }
+.rel button { font-size: 0.85rem; padding: 0.15rem 0.6rem; }
+.rel .lbl { margin-right: 2px; }
+.legend span.clk { cursor: pointer; }
+.legend span.clk:hover { color: var(--ink); }
+.legend span.on { color: var(--ink); text-decoration: underline; }
+.dot { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 8px; }

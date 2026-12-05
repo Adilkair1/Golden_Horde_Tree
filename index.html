@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Jochi’s Tree: The Golden Horde Family Tree</title>
-  <meta name="description" content="An interactive family tree of Jochi and the Golden Horde, built for ASIA 203 Empire on Horseback.">
+  <title>Jochi’s Tree</title>
+  <meta name="description" content="An interactive family tree of Jochi and the Golden Horde, made for ASIA 203 Empire on Horseback.">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -14,8 +14,8 @@
       <p class="sub">Chinggis Khan’s oldest son and his root</p>
     </div>
     <nav>
-      <a href="#sources">Sources</a>
       <a href="#about">About</a>
+      <a href="#sources">Sources</a>
     </nav>
   </header>
 
@@ -24,56 +24,45 @@
       <div class="toolbar">
         <button id="btn-reset" type="button">Reset view</button>
         <button id="btn-clear" type="button">Clear highlight</button>
-        <span class="hint">Scroll to zoom · drag to pan · click a person</span>
+        <span class="hint">Scroll to zoom, drag to pan, click a person</span>
       </div>
       <svg id="tree" role="img" aria-label="Family tree of Jochi's descendants, placed by date"></svg>
       <div class="legend" id="legend"></div>
     </section>
 
-    <aside class="panel" aria-label="Stories and details">
-      <div id="panel-intro" class="card">
-        <h2>The question</h2>
-        <p>Chinggis Khan’s eldest son, Jochi, had a father problem: a rumour that he was not Chinggis’s son at all. Yet Jochi’s line outlived almost every rival branch and shaped the map from Crimea to Kazakhstan.</p>
-        <p><strong>So what?</strong> Legitimacy in the Mongol world was blood, marriage and storytelling. Follow a story path to see how.</p>
-      </div>
-
-      <div id="panel-stories" class="card">
-        <h2>Story paths</h2>
-        <ol id="story-list" class="story-list"></ol>
-      </div>
-
-      <div id="panel-story" class="card" hidden>
-        <button id="story-back" type="button" class="link">← All stories</button>
-        <h2 id="story-title"></h2>
-        <p class="step-count" id="story-count"></p>
-        <h3 id="step-title"></h3>
-        <p id="step-text"></p>
-        <p class="chips" id="step-src"></p>
-        <div class="step-nav">
-          <button id="step-prev" type="button">Previous</button>
-          <button id="step-next" type="button">Next</button>
+    <aside class="panel" aria-label="People">
+      <div id="view-browse">
+        <div class="card">
+          <h2>The question</h2>
+          <p>Chinggis Khan’s oldest son Jochi had a father problem. People doubted he was Chinggis’s son at all. Even so, his family ruled the western steppe for centuries, and the Crimean, Kazan, Uzbek and Kazakh khans all came from it.</p>
+          <p><strong>So what?</strong> In the Mongol world you could not be khan without Chinggis’s blood, so every ruler had to show where his blood came from. Click anyone on the tree to read about him and see the land he ruled.</p>
+        </div>
+        <div class="card">
+          <h2>All people</h2>
+          <input id="search" type="search" placeholder="Search a name" aria-label="Search a name">
+          <div id="people-list"></div>
         </div>
       </div>
 
-      <div id="panel-person" class="card" hidden>
-        <button id="person-close" type="button" class="link">× Close</button>
-        <h2 id="person-name"></h2>
-        <p class="years" id="person-years"></p>
-        <p id="person-role"></p>
-        <p id="person-note"></p>
-        <p id="person-legacy" class="legacy"></p>
-        <p id="person-so" class="so"></p>
-        <p id="person-flag" class="flag"></p>
-        <p class="chips" id="person-src"></p>
+      <div id="view-person" hidden>
+        <button id="person-back" type="button" class="link">← All people</button>
+        <div class="card">
+          <h2 id="p-name"></h2>
+          <p class="years" id="p-years"></p>
+          <div id="p-map" class="map"></div>
+          <p class="maplabel" id="p-maplabel"></p>
+          <p id="p-bio"></p>
+          <div id="p-rel" class="rel"></div>
+        </div>
       </div>
     </aside>
   </main>
 
   <section id="about" class="doc">
     <h2>About this project</h2>
-    <p>This is a creative final project for ASIA 203, <em>Empire on Horseback</em> (Rice University). It argues that the Chinggisid principle, the idea that only Chinggis’s descendants could rule, outlived the family trees that were supposed to carry it. The tree places people by approximate date of prominence on the vertical axis (compressed after 1550), so a person’s height is not their birth year.</p>
-    <p><strong>Reading the lines.</strong> Solid line: direct descent as the sources record it. Dashed line: descent accepted, generations left out. Dotted red line: descent claimed in tradition but debated by scholars. Curves between people show marriage, alliance, conflict, or a mother’s side.</p>
-    <p><strong>Known uncertainties.</strong> Lecture slides and scholarship disagree on some dates (Berke’s conversion, Crimea’s founding, the Kazakh Khanate’s founding year) and on horde colour names. Those are flagged on the individual cards.</p>
+    <p>This is my creative final project for ASIA 203, <em>Empire on Horseback</em>. The idea is that the rule that only Chinggis’s family could be khan lasted longer than the family trees that were supposed to carry it. When Batu’s line died out in 1359, other branches of Jochi’s sons took over, and Timur and Babur found other ways to get the blood.</p>
+    <p><strong>How to read the tree.</strong> Higher up is earlier. A solid line is direct descent. A dashed line means the person is a descendant but some generations are left out. A dotted red line means the family claims the link but historians argue about it. The curves between people show marriage, alliance, conflict, or a mother’s side.</p>
+    <p><strong>About the maps.</strong> They are rough and hand drawn to show the general area a ruler held, not exact borders. The tree does not have every khan, only the ones that matter most to the story, and some dates change depending on the source.</p>
   </section>
 
   <section id="sources" class="doc">
@@ -82,13 +71,14 @@
   </section>
 
   <footer class="doc foot">
-    <p>ASIA 203 · final creative project · <a href="https://github.com/Adilkair1/Golden_Horde_Tree">GitHub repository</a></p>
+    <p>ASIA 203 final creative project · <a href="https://github.com/Adilkair1/Golden_Horde_Tree">GitHub repository</a></p>
   </footer>
 
   <script src="js/d3.min.js"></script>
   <script src="data/sources.js"></script>
+  <script src="data/world.js"></script>
+  <script src="data/regions.js"></script>
   <script src="data/people.js"></script>
-  <script src="data/stories.js"></script>
   <script src="js/tree.js"></script>
 </body>
 </html>
