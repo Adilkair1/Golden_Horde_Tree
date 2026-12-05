@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jochi’s Tree: The Golden Horde Family Tree</title>
+  <meta name="description" content="An interactive family tree of Jochi and the Golden Horde, built for ASIA 203 Empire on Horseback.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="top">
+    <div>
+      <h1>Jochi’s Tree</h1>
+      <p class="sub">How one doubted son of Chinggis Khan became the root of Crimea, Kazan, the Uzbeks and the Kazakhs</p>
+    </div>
+    <nav>
+      <a href="#sources">Sources</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <main class="layout">
+    <section class="stage" aria-label="Interactive family tree">
+      <div class="toolbar">
+        <button id="btn-reset" type="button">Reset view</button>
+        <button id="btn-clear" type="button">Clear highlight</button>
+        <span class="hint">Scroll to zoom · drag to pan · click a person</span>
+      </div>
+      <svg id="tree" role="img" aria-label="Family tree of Jochi's descendants, placed by date"></svg>
+      <div class="legend" id="legend"></div>
+    </section>
+
+    <aside class="panel" aria-label="Stories and details">
+      <div id="panel-intro" class="card">
+        <h2>The question</h2>
+        <p>Chinggis Khan’s eldest son, Jochi, had a father problem: a rumour that he was not Chinggis’s son at all. Yet Jochi’s line outlived almost every rival branch and shaped the map from Crimea to Kazakhstan.</p>
+        <p><strong>So what?</strong> Legitimacy in the Mongol world was blood, marriage and storytelling. Follow a story path to see how.</p>
+      </div>
+
+      <div id="panel-stories" class="card">
+        <h2>Story paths</h2>
+        <ol id="story-list" class="story-list"></ol>
+      </div>
+
+      <div id="panel-story" class="card" hidden>
+        <button id="story-back" type="button" class="link">← All stories</button>
+        <h2 id="story-title"></h2>
+        <p class="step-count" id="story-count"></p>
+        <h3 id="step-title"></h3>
+        <p id="step-text"></p>
+        <p class="chips" id="step-src"></p>
+        <div class="step-nav">
+          <button id="step-prev" type="button">Previous</button>
+          <button id="step-next" type="button">Next</button>
+        </div>
+      </div>
+
+      <div id="panel-person" class="card" hidden>
+        <button id="person-close" type="button" class="link">× Close</button>
+        <h2 id="person-name"></h2>
+        <p class="years" id="person-years"></p>
+        <p id="person-role"></p>
+        <p id="person-note"></p>
+        <p id="person-so" class="so"></p>
+        <p id="person-flag" class="flag"></p>
+        <p class="chips" id="person-src"></p>
+      </div>
+    </aside>
+  </main>
+
+  <section id="about" class="doc">
+    <h2>About this project</h2>
+    <p>This is a creative final project for ASIA 203, <em>Empire on Horseback</em> (Rice University). It argues that the Chinggisid principle, the idea that only Chinggis’s descendants could rule, outlived the family trees that were supposed to carry it. The tree places people by approximate date of prominence on the vertical axis, so a person’s height is not their birth year.</p>
+    <p><strong>Reading the lines.</strong> Solid line: direct descent as the sources record it. Dashed line: descent accepted, generations left out. Dotted red line: descent claimed in tradition but debated by scholars. Curves between people show marriage, alliance, conflict, or a mother’s side.</p>
+    <p><strong>Known uncertainties.</strong> Lecture slides and scholarship disagree on some dates (Berke’s conversion, Crimea’s founding, the Kazakh Khanate’s founding year) and on horde colour names. Those are flagged on the individual cards.</p>
+  </section>
+
+  <section id="sources" class="doc">
+    <h2>Sources</h2>
+    <div id="source-list"></div>
+  </section>
+
+  <footer class="doc foot">
+    <p>ASIA 203 · final creative project · <a href="https://github.com/Adilkair1/Golden_Horde_Tree">GitHub repository</a></p>
+  </footer>
+
+  <script src="js/d3.min.js"></script>
+  <script src="data/sources.js"></script>
+  <script src="data/people.js"></script>
+  <script src="data/stories.js"></script>
+  <script src="js/tree.js"></script>
+</body>
+</html>
